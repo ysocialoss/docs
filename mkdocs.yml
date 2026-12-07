@@ -1,3 +1,5 @@
-site_name: My Docs
+site_name: ysocial documentation
+site_url: https://docs.ysocial.cc
+site_description: Documentation for ysocial projects.
 theme:
   name: shadcn
