@@ -1,0 +1,61 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="JGKXl9Y1N3mFKrgTfY1h">
+    <mxGraphModel dx="1178" dy="652" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t9dWGmgL6JIo7m2hyyjJ-3" edge="1" parent="1" source="t9dWGmgL6JIo7m2hyyjJ-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=default;sketch=1;curveFitting=1;jiggle=2;" target="t9dWGmgL6JIo7m2hyyjJ-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t9dWGmgL6JIo7m2hyyjJ-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;sketch=1;curveFitting=1;jiggle=2;" value="&lt;div&gt;Client&lt;/div&gt;&lt;div&gt;(web, android, ...)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="t9dWGmgL6JIo7m2hyyjJ-5" edge="1" parent="1" source="t9dWGmgL6JIo7m2hyyjJ-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.25;entryY=0;entryDx=0;entryDy=0;fontColor=default;sketch=1;curveFitting=1;jiggle=2;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" target="t9dWGmgL6JIo7m2hyyjJ-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t9dWGmgL6JIo7m2hyyjJ-8" edge="1" parent="1" source="t9dWGmgL6JIo7m2hyyjJ-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=default;sketch=1;curveFitting=1;jiggle=2;" target="t9dWGmgL6JIo7m2hyyjJ-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t9dWGmgL6JIo7m2hyyjJ-2" parent="1" style="whiteSpace=wrap;html=1;rounded=0;labelBackgroundColor=none;sketch=1;curveFitting=1;jiggle=2;" value="Caddy (web)" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="t9dWGmgL6JIo7m2hyyjJ-4" parent="1" style="whiteSpace=wrap;html=1;rounded=0;labelBackgroundColor=none;sketch=1;curveFitting=1;jiggle=2;" value="static SPA files (dist)" vertex="1">
+          <mxGeometry height="50" width="130" x="520" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="t9dWGmgL6JIo7m2hyyjJ-10" edge="1" parent="1" source="t9dWGmgL6JIo7m2hyyjJ-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=default;sketch=1;curveFitting=1;jiggle=2;" target="t9dWGmgL6JIo7m2hyyjJ-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t9dWGmgL6JIo7m2hyyjJ-7" parent="1" style="whiteSpace=wrap;html=1;rounded=0;labelBackgroundColor=none;sketch=1;curveFitting=1;jiggle=2;" value="/api /auth /webhooks" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="t9dWGmgL6JIo7m2hyyjJ-12" edge="1" parent="1" source="t9dWGmgL6JIo7m2hyyjJ-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;fontColor=default;sketch=1;curveFitting=1;jiggle=2;" target="t9dWGmgL6JIo7m2hyyjJ-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t9dWGmgL6JIo7m2hyyjJ-17" edge="1" parent="1" source="t9dWGmgL6JIo7m2hyyjJ-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontColor=default;sketch=1;curveFitting=1;jiggle=2;" target="t9dWGmgL6JIo7m2hyyjJ-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t9dWGmgL6JIo7m2hyyjJ-18" edge="1" parent="1" source="t9dWGmgL6JIo7m2hyyjJ-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.25;exitY=1;exitDx=0;exitDy=0;fontColor=default;sketch=1;curveFitting=1;jiggle=2;" target="t9dWGmgL6JIo7m2hyyjJ-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t9dWGmgL6JIo7m2hyyjJ-19" edge="1" parent="1" source="t9dWGmgL6JIo7m2hyyjJ-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=1;exitDx=0;exitDy=0;fontColor=default;sketch=1;curveFitting=1;jiggle=2;" target="t9dWGmgL6JIo7m2hyyjJ-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t9dWGmgL6JIo7m2hyyjJ-9" parent="1" style="whiteSpace=wrap;html=1;rounded=0;labelBackgroundColor=none;sketch=1;curveFitting=1;jiggle=2;" value="ysocial-api (Express)" vertex="1">
+          <mxGeometry height="60" width="110" x="375" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="t9dWGmgL6JIo7m2hyyjJ-11" parent="1" style="whiteSpace=wrap;html=1;rounded=0;labelBackgroundColor=none;sketch=1;curveFitting=1;jiggle=2;" value="Livekit HTTP API" vertex="1">
+          <mxGeometry height="50" width="130" x="520" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="t9dWGmgL6JIo7m2hyyjJ-14" parent="1" style="whiteSpace=wrap;html=1;rounded=0;labelBackgroundColor=none;sketch=1;curveFitting=1;jiggle=2;" value="&lt;div&gt;R2 (media storage)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="130" x="520" y="832" as="geometry" />
+        </mxCell>
+        <mxCell id="t9dWGmgL6JIo7m2hyyjJ-15" parent="1" style="whiteSpace=wrap;html=1;rounded=0;labelBackgroundColor=none;sketch=1;curveFitting=1;jiggle=2;" value="&lt;div&gt;CNS (identity provider)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="130" x="520" y="892" as="geometry" />
+        </mxCell>
+        <mxCell id="t9dWGmgL6JIo7m2hyyjJ-16" parent="1" style="whiteSpace=wrap;html=1;rounded=0;labelBackgroundColor=none;sketch=1;curveFitting=1;jiggle=2;" value="PostgreSQL" vertex="1">
+          <mxGeometry height="40" width="130" x="520" y="952" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

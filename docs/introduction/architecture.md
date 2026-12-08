@@ -4,25 +4,9 @@ ysocial is a set of services around one PostgreSQL database. The API is the only
 
 ## Runtime view
 
-```text
-Browser / Android
-       |
-       | HTTPS
-       v
-   Caddy (web)
-   |          |
-   |          +--> static SPA files (dist)
-   |
-   +--> /api, /auth, /webhooks
-              |
-              v
-        ysocial-api (Express)
-        |       |       |       |
-        |       |       |       +--> LiveKit HTTP API
-        |       |       +----------> R2 (media objects)
-        |       +------------------> CNS identity provider
-        +--------------------------> PostgreSQL
-```
+![Clients (web, Android) connect to Caddy. Caddy serves the static SPA files and forwards /api, /auth and /webhooks to ysocial-api (Express), which talks to PostgreSQL, CNS (identity provider), R2 (media storage) and the LiveKit HTTP API.](./runtime-view.webp)
+
+<a href="/introduction/runtime-view.drawio" download="runtime-view.drawio">Download the diagram source (runtime-view.drawio)</a>
 
 The API also calls optional services:
 
